@@ -181,7 +181,7 @@
 <p>In summary, each participant expressed their desire to leverage their personal talents and experience in the program. By taking on different responsibilities and offering their own skills, participants believe they can make the project a success. Next, the team will continue to discuss and collaborate on the development and promotion of the website to achieve a successful step towards making the website a GPT 4.0 intelligent assistant.</p>
 
 
-##Iteration 2-Resource Needs Template
+## Iteration 2-Resource Needs Template
 <h1>Resoures Needs</h1>
 <h2>Table1:Resource needs for our project</h2>
 
@@ -217,6 +217,6 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 <p>Reference:Excelonist (n.d.) PM template. http://www.Excelonist.com </p>
 
 
-#Iteration 2-Gantt Chart
+## Iteration 2-Gantt Chart
 
 ![Gantt](https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/1c3875fd-68ed-4c88-b773-71ca530d38d3)
