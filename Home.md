@@ -20,7 +20,7 @@
 <td>Please bring:</td><td colspan="3">Laptop</td>
 </tr>
 <tr>
-<td>Agenda items:</td><td colspan="3">The initiation of the intelligent assistant based on the gpt4.0 and The plannign of the intelligent assistant based on the GPT 4.0</td>
+<td>Agenda items:</td><td colspan="3">The initiation of the intelligent assistant based on the GPT 4.0 and The planning of the intelligent assistant based on the GPT 4.0</td>
 </tr>
 </table>
 <h3>Minutes</h3>
@@ -29,7 +29,7 @@
 <th>Agenda Item 1:</th><th>Presenter</th>
 </tr>
 <tr>
-<td>The initiation of a web site of the intelligent assistant based on the gpt4.0</td><td>Xavier</td>
+<td>The initiation of a web site of the intelligent assistant based on the GPT 4.0</td><td>Xavier</td>
 </tr>
 </table>
 <h4>Discussion:</h4>
