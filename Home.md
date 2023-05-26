@@ -137,7 +137,7 @@
 <td colspan="2">Group number:</td><td colspan="3">Group 6</td>
 </tr>
 <tr>
-<td colspan="2">Conference theme:</td><td colspan="3">The initiation of the intelligent assistant based on the gpt4.0 and The plannign of the intelligent assistant based on the GPT 4.0</td>
+<td colspan="2">Conference theme:</td><td colspan="3">The initiation of the intelligent assistant based on the GPT 4.0 and The plannign of the intelligent assistant based on the GPT 4.0</td>
 </tr>
 <tr>
 <td colspan="2">Meeting time:</td><td colspan="3">20th,May,2023</td>
