@@ -182,8 +182,8 @@
 
 
 ## Iteration 2-Resource Needs Template
-<h1>Resoures Needs</h1>
-<h2>Table1:Resource needs for our project</h2>
+### Resoures Needs
+### Table1:Resource needs for our project
 
 <table>
 <tr>
