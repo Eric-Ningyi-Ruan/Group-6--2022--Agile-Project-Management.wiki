@@ -125,10 +125,11 @@
 
 ## Iteration 1| Week 2
 -Persona Template 1
-
+<img width="500" alt="Persona Template 1" src="https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/a0e9ffbd-c8bc-4888-881f-0e2e4e825ca2">
 -Persona Template 2
-
+<img width="500" alt="Persona Template 2" src="https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/31e6a5d9-1d32-4630-9bbe-cec2c3d00ba8">
 -Persona Template 3
+<img width="500" alt="Persona Template 3" src="https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/1036a18f-28b9-4b3d-aba3-0f65240cfec5">
 
 ## Iteration 1 (complete from Week 1 & Week 2)-Progress Report(group)
 <h1>Progress Report</h1>
