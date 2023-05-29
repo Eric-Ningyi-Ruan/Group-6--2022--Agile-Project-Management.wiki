@@ -1,60 +1,47 @@
 # Welcome to the Group-6--2022--Agile-Project-Management wiki!
 ## Iteration 1 | Week 1
 ### 1.Group Meeting Report
-<h1>Group Meeting Report</h1>
+<h1>Group Meeting Report -Iteration 1</h1>
 <h2>Notice of Meeting and Agenda</h2>
-<table>
-<tr>
-<td>Sponsor:</td><td>Xavier</td><td>Name of Group:</td><td>Group 6</td>
-</tr>
-<tr>
-<td>Group Lead:</td><td>Xavier</td><td>Note taker:</td><td>Eric</td>
-</tr>
-<tr>
-<td>Attendees:</td><td colspan="3">Xavier Chongwei Zhao,Eric Ningyi Ruan,Twilight Liying Wu,Lareina Xiaoshan Huang</td>
-</tr>
-<tr>
-<td>Absent:</td><td colspan="3">Null</td>
-</tr>
-<tr>
-<td>Please bring:</td><td colspan="3">Laptop</td>
-</tr>
-<tr>
-<td>Agenda items:</td><td colspan="3">The initiation of the intelligent assistant based on the GPT 4.0 and The planning of the intelligent assistant based on the GPT 4.0</td>
-</tr>
-</table>
+
+ 
+
+|Sponsor:    | Xavier |Name of Group:|Group 6|
+|:--------       | :-----   |:------------------|:---------|
+|**Group Lead:**| Xavier|**Note taker:**|Eric|
+|**Attendees:**    |Xavier Eric Twilight Lareina       |
+|**Absent:**|null|
+| **Please bring:** |Laptop  |
+|  **Agenda items:**|With excellent e-commerce cases, learn from experience, build a preliminary e-commerce map and plan for the website|
 <h3>Minutes</h3>
 <table>
 <tr>
-<th>Agenda Item 1:</th><th>Presenter</th>
+<th>Agenda Item 1:</th><th>Presenter:</th>
 </tr>
 <tr>
-<td>The initiation of a web site of the intelligent assistant based on the GPT 4.0</td><td>Xavier</td>
+<td>With excellent e-commerce cases, learn from experience, build a preliminary e-commerce map</td><td>Xavier</td>
 </tr>
 </table>
 <h4>Discussion:</h4>
-<p>The requirement of the prototype, what the assistant need to realize and the the target customers and why should we create it and how to create it( what instrument and technique to apply).</p>
-
- 1. The assistant should communicate with the owner fluently and freely.
+<p>The requirement of the prototype: <br>1.identify the customer service goal <br>2.how we need to display and sell our produncts  <br>3. how to create it( what instrument and technique to apply).</p>
+<h4>Conclusion</h4>
+ 1. The website is going to fulfil people's requirement for online transaction.
  2. Any group of people.
- 3. To assist people in any situation and to fullfil their needs
- 4. Use the Android Studio| gpt4.0| git| git hub| Java eclipse
- 
- <h4>Conclusions:</h4>
+ 3. Identify some situations and to fullfil people's needs
+ 4. Use the html(Dreamweaver)| gpt4.0| git| git hub| Java eclipse
 <p> All these actions can be done within a month and everybody and take their responsibility.</p>
 
 | Action items |Person responsible  |Deadline
 |:--|:--|:--|
 |Learn to use the technique  |everyone  |May 20th
-|Searching for relevant skills  |Lareina  |May 20th
+|Searching for relevant skills(financial)|Lareina  |May 20th
 |Test the feasibility |Xavier Eric Twilight  |May 20th
-
 <table>
 <tr>
-<th>Agenda Item 2:</th><th>Presenter</th>
+<th>Agenda Item 2:</th><th>Presenter:</th>
 </tr>
 <tr>
-<td>The planning of the assistant</td><td>Xavier</td>
+<td>The planning of the website</td><td>Xavier</td>
 </tr>
 </table>
 <h4>Discussion:</h4>
@@ -66,17 +53,15 @@
 |:--|:--|:--
 |Create the repository in git hub  |Everyone  |May 25th
 |The testing and training of the gpt4.0 |Xavier  |May 25th
-|The planning of the structure |Eric  |May 25th
-
+|The planning of the structure of the website|Eric  |May 25th
 <table>
 <tr>
-<th>Agenda Item 3:</th><th>Presenter</th>
+<th>Agenda Item 3:</th><th>Presenter:</th>
 </tr>
 <tr>
 <td>The demo submission</td><td>Xavier</td>
 </tr>
 </table>
-
 <h4>Discussion:</h4>
 <p>Is the demo can fullfil the requirement what we come up with at the beginning.</p>
 <h4>Conclusions:</h4>
@@ -97,9 +82,11 @@
 3. [Java eclipse](https://www.jetbrains.com.cn/idea/promo/?utm_source=baidu&utm_medium=cpc&utm_campaign=cn-bai-competitor-ph-pc&utm_content=competitor_intellij&utm_term=eclipse%20java&bd_vid=10952358892143418265)
 4. [The tutoring web site of html5](https://www.w3schools.com/html/)
 5. [The lifecycle management](https://www.coursera.org/articles/project-management-lifecycle)
+6. [Commerce website development](https://www.webfx.com/web-development/glossary/what-is-ecommerce-web-development/#)
 
 <h3>Date of next meeting:</h3>
 <p>May 20th</p>
+
 
 
 ### 2.Stakeholder Register Template
@@ -128,7 +115,7 @@
 <img width="500" alt="Persona Template 2" src="https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/31e6a5d9-1d32-4630-9bbe-cec2c3d00ba8">
 <img width="500" alt="Persona Template 3" src="https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/1036a18f-28b9-4b3d-aba3-0f65240cfec5">
 
-## Iteration 1 (complete from Week 1 & Week 2)-Progress Report(group)
+## Iteration 1 (complete from Week 1 & Week 2)-Meeting Report(in detail)
 <h1>Progress Report</h1>
 <table>
 <tr>
@@ -179,6 +166,59 @@
 <p>In summary, each participant expressed their desire to leverage their personal talents and experience in the program. By taking on different responsibilities and offering their own skills, participants believe they can make the project a success. Next, the team will continue to discuss and collaborate on the development and promotion of the website to achieve a successful step towards making the website a GPT 4.0 intelligent assistant.</p>
 
 
+## Iteration 1 (complete from Week 1 & Week 2)-Progress Report(group)
+<h1>Progress Report - Iteration 1</h1>
+<h2>Group Number:Group 6</h2>
+<h3>Group Members:Xavier Chongwei Zhao,Eric Ningyi Ruan,Twilight Liying Wu,Lareina Xiaoshan Huang</h3>
+<h3>Xavier Chongwei Zhao</h3>
+<h4>Contribution:<br>
+1st. Develop and maintain the technical part of the website. He needs to be able to write high quality code and ensure the performance and security of the site.<br>
+2nd. Develop a clear development plan to ensure that the site is delivered on time and meets all technical requirements.</h4>
+<h3>Eric Ningyi Ruan</h3>
+<h4>Contribution:<br>
+1st. Editor-in-chief of website content, responsible for maintaining website
+content and ensuring the quality and accuracy of website content.<br>
+2nd. Manage the content of the website by maintaining close contact with
+other departments to ensure the integrity and accuracy of the content.<br>
+3rd. Responsible for managing the layout process of articles on the website
+to ensure that the website looks clean, professional and easy to read and
+understand.</h4>
+<h3>Twilight Liying Wu</h3>
+<h4>Contribution:<br>
+1st. Responsible for the planning, implementation and supervision of the
+whole project.<br>
+2nd. Lead and manage the whole team, ensure the project completion on
+time and quality, and maintain good communication and relationship with
+customers.</h4>
+<h3>Lareina Xiaoshan Huang</h3>
+<h4>Contribution:<br>
+1st. Responsible for developing publicity and marketing strategies for the
+website.<br>
+2nd. Used her extensive knowledge of marketing to promote the website,
+from website publicity to the design of social media advertisements, to
+increase its visibility and traffic.
+</h4>
+<h2>Reflection on our group work</h2>
+<h3>What's working:</h3>
+<h4>·We make a good team.<br>
+·Our group was always ahead in finishing the homework.<br>
+·We are so interested in project management that we approach each topic with a passion.<br>
+·We try to communicate in person.<br>
+·Each of us has his/her own responsibility.<br>
+·Complete the tasks assigned to each member as planned.<br>
+·Communicate problems ahead of time and resolve them promptly.<br>
+·We have an enterprising spirit.</h4>
+<h3>What's not working:</h3>
+<h4>·Our discussion go beyond the subject sometimes.<br>
+·The proficiency of relevant tools is still not enough.<br>
+</h4>
+<h3>What can be improved for Iteration 3</h3>
+<h4>
+·Each member should share a common understanding of the knowledge before getting into the discussion to prevent the topic going too far.<br>
+·Develop actionable plans to improve the visibility of our teamwork using visual tools or collaboration platforms.
+</h4>
+
+
 ## Iteration 2-Resource Needs Template
 ### Resoures Needs
 ### Table1:Resource needs for our project
@@ -218,3 +258,110 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 ## Iteration 2-Gantt Chart
 
 ![Gantt](https://github.com/Eric-Ningyi-Ruan/Group-6--2022--Agile-Project-Management/assets/134042702/1c3875fd-68ed-4c88-b773-71ca530d38d3)
+
+## Iteration 2-Group Meeting Report -Iteration 2
+<h1>Group Meeting Report - Iteration 2</h1>
+<h2>Notice of Meeting and Agenda</h2>
+
+ 
+
+|Sponsor:    | Xavier |Name of Group:|Group 6|
+|:--------       | :-----   |:------------------|:---------|
+|**Group Lead:**| Xavier Chongwei Zhao|**Note taker:**|Lareina Xiaoshan Huang|
+|**Attendees:**    |Eric Ningyi Ruan,Lareina Xiaoshan Huang,Twilight Liying Wu|
+|**Absent:**|null|
+| **Please bring:** |Laptop  |
+|  **Agenda items:**|1. Each person addresses the difficulties encountered in Iteration. <br>2.Communicate and find solutions to the difficulties encountered in Iteration 2.|
+
+<h3>Minutes</h3>
+<table>
+<tr>
+<th>Agenda Item 1:</th><th>Presenter:</th>
+</tr>
+<tr>
+<td>Each person addresses the difficulties encountered in Iteration 2</td><td>Eric Ningyi Ruan</td>
+</tr>
+</table>
+<h4>Discussion:</h4>
+<p>First, everyone at the meeting gave a brief report on their current work progress.Second,everyone at the meeting brought up their own difficulties with Iteration 2.</p>
+ <h4>Conclusions:</h4>
+<p> Brainstorm ideas.To find the best solution to the dilemma..</p>
+
+| Action items |Person responsible  |Deadline
+|:--|:--|:--|
+|Everyone gives a brief report on their progress,and the rest record potentially fatal weaknesses.|Depends on others to finds their potential problems.|2023.5.25
+|Each person has a healthy discussion about the shortcomings of the others they have documented.|Everyone is introspectiveness and get to know their shortcomings.|2023.5.25
+|Everyone gives a brief report on their progress,and the rest record potentially fatal weaknesses.|Depends on others to finds their potential problems.|2023.5.25|
+|Each person has a healthy discussion about the shortcomings of the others they have documented.|Everyone is introspectiveness and get to know their shortcomings.|2023.5.25|
+<table>
+<tr>
+<th>Agenda Item 2:</th><th>Presenter:</th>
+</tr>
+<tr>
+<td>Communicate and find solutions to the difficulties encountered in Iteration 2.</td><td>Eric Ningyi Ruan</td>
+</tr>
+</table>
+<h4>Discussion:</h4>
+<p>We found some problems in the project:for example,we were not familiar with git language,unstable network environment caused github could not log in normally,and it took too long to make needed source of Markdown language.</p>
+<h4>Conclusions:</h4>
+<p>Put forward different solutions for different problems: continue to learn Git language, and ask questions and feedback in wechat group when everyone has problems; Refresh repeatedly to get on github; Try to learn Markdown and see if previous templates can be adapted.</p>
+
+|Action items|Person responsible  |Deadline
+|:--|:--|:--
+|Each person put forward his or her main dilemma based on the potential problems mentioned by others, and other team members helped to find solutions.|Work on iteration 2 will be effectively advanced.|2023.5.25
+
+
+<h2>Other Information<h2>
+<h3>Resources:</h3>
+
+
+1. [The availibility of gpt4.0](https://www.digitaltrends.com/computing/chatgpt-4-everything-we-know-so-far/)
+2. [The gpt4.0 website](https://www.digitaltrends.com/computing/chatgpt-4-everything-we-know-so-far/)
+3. [Java eclipse](https://www.jetbrains.com.cn/idea/promo/?utm_source=baidu&utm_medium=cpc&utm_campaign=cn-bai-competitor-ph-pc&utm_content=competitor_intellij&utm_term=eclipse%20java&bd_vid=10952358892143418265)
+4. [The tutoring web site of html5](https://www.w3schools.com/html/)
+5. [The lifecycle management](https://www.coursera.org/articles/project-management-lifecycle)
+6. [Commerce website development](https://www.webfx.com/web-development/glossary/what-is-ecommerce-web-development/#)
+
+
+## Iteration 1 (complete from Week 4 & Week 5)-Progress Report(group)
+<h1>Progress Report - Iteration 2</h1>
+<h2>Group Number:Group 6</h2>
+<h3>Group Members:Xavier Chongwei Zhao,Eric Ningyi Ruan,Twilight Liying Wu,Lareina Xiaoshan Huang</h3>
+<h3>Xavier Chongwei Zhao</h3>
+<h4>Contribution:<br>
+1st. Create a resource template from Twilgiht's integrated information.<br>
+2nd. Be the first person to understand all the requirements and knowledge and explain it to everyone in the group.</h4>
+<h3>Eric Ningyi Ruan</h3>
+<h4>Contribution:<br>
+1st. Make gantt chart according to the division of labor of each member in the group.<br>
+2nd. Collaborate with Lareina to upload everything to the team's gitee repository.<br>
+3rd. Bring everyone's attention back to the topic when the topic goes on.</h4>
+<h3>Twilight Liying Wu</h3>
+<h4>Contribution:<br>
+1st. Identify the relevant resources needed for this project and integrate them with Xavier.<br>
+2nd. In the group discussion stage, the resources found will be introduced to provide help for brainstorming.</h4>
+<h3>Lareina Xiaoshan Huang</h3>
+<h4>Contribution:<br>
+1st. Cooperated with Eric to upload the contents of gitee repository, and modified relevant contents that could not be identified on gitee repository.<br>
+2nd. Brainstorm ideas from everyone at the meeting and select the best.<br>
+</h4>
+<h2>Reflection on our group work</h2>
+<h3>What's working:</h3>
+<h4>·We make a good team.<br>
+·Our group was always ahead in finishing the homework.<br>
+·We are so interested in project management that we approach each topic with a passion.<br>
+·We try to communicate in person.<br>
+·Each of us has his/her own responsibility.<br>
+·Complete the tasks assigned to each member as planned.<br>
+·Communicate problems ahead of time and resolve them promptly.<br>
+·We have an enterprising spirit.</h4>
+<h3>What's not working:</h3>
+<h4>·Our discussion go beyond the subject sometimes.<br>
+·The proficiency of relevant tools is still not enough.<br>
+·When working in a team, because we don't have to work together in real time. It can lead to rework.
+</h4>
+<h3>What can be improved for Iteration 3</h3>
+<h4>
+·Each member should share a common understanding of the knowledge before getting into the discussion to prevent the topic going too far.<br>
+·Develop actionable plans to improve the visibility of our teamwork using visual tools or collaboration platforms.
+</h4>
