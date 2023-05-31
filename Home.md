@@ -486,6 +486,6 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Twilight</td>
 		<td>Since it is the first time for the four-member team to cooperate, there are problems in personnel management and project management, resulting in low efficiency of project management, cost increase, schedule delay, etc., and relevant measures need to be taken to solve them. Twilight needs to follow this up.</td>
 		<td>Open</td>
-		<td>[Management Risk]<a href="https://www.investopedia.com/terms/m/managementrisk.asp#:~:text=Key%20Takeaways%201%20Management%20risk%20is%20the%20risk%E2%80%94financial%2C,an%20investment%20fund%20is%20also%20called%20management%20risk."></td>
+		<td><a href="https://www.investopedia.com/terms/m/managementrisk.asp#:~:text=Key%20Takeaways%201%20Management%20risk%20is%20the%20risk%E2%80%94financial%2C,an%20investment%20fund%20is%20also%20called%20management%20risk.">[Management Risk]</a></td>
 	</tr>
 	</table>
