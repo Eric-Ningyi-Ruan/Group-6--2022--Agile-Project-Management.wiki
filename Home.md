@@ -390,7 +390,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Eric</td>
 		<td>Review the code and debug</td>
 		<td>Open</td>
-		<td>[html learning](https://www.w3schools.com/html/)</td>
+		<td><a href="https://www.w3schools.com/html/">[html learning]</a></td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -402,7 +402,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Xavier</td>
 		<td>Review the code and debug and repost the picture</td>
 		<td>Open</td>
-		<td>[Java learning](https://www.w3schools.com/java/)</td>
+		<td><a href="https://www.w3schools.com/java/">[Java learning]</a></td>
 	</tr>
 	<tr>
 		<td>3</td>
@@ -414,7 +414,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Twilight</td>
 		<td>Review the code and debug and check the server</td>
 		<td>Open</td>
-		<td>[html learning](https://www.w3schools.com/html/)</td>
+		<td><a href="https://www.w3schools.com/html/">[html learning]</a></td>
 	</tr>
 		<tr>
 		<td>4</td>
@@ -426,7 +426,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Twilight</td>
 		<td>In project construction, pay attention to their communication methods. Reach an agreement with the project stakeholders to set a fixed time for communication. So as not to delay the effective progress of the project.</td>
 		<td>Open</td>
-		<td>[The Importance of Communication in Project Management]( https://www.indeed.com/career-advice/career-development/importance-of-communication-in-project-management)</td>
+		<td><a href="https://www.indeed.com/career-advice/career-development/importance-of-communication-in-project-management">[The Importance of Communication in Project Management]</a></td>
 	</tr>
 	<tr>
 		<td>5</td>
@@ -438,7 +438,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Eric、Xavier</td>
 		<td>A hard disk should be prepared for data backup to prevent data loss. Secondly, regular security detection and maintenance should be carried out for cloud storage accounts to avoid firewall problems.</td>
 		<td>Open</td>
-		<td>[Why is data privacy important?]( https://www.dashlane.com/blog/what-is-data-privacy-why-is-it-important)</td>
+		<td><a href="https://www.dashlane.com/blog/what-is-data-privacy-why-is-it-important">[Why is data privacy important?]</a></td>
 	</tr>
 	<tr>
 		<td>6</td>
@@ -450,7 +450,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Eric、Xavier、Twilight</td>
 		<td>Review the code and debug, gather evidence and post them to the police</td>
 		<td>Open</td>
-		<td>[The types of scam](https://www.fortinet.com/resources/cyberglossary/internet-fraud)<br>[What type of scam do you need to report? | USAGov](https://www.usa.gov/where-report-scams/what-type-scam-do-you-need-report#block-usagov-content)</td>
+		<td><a href="https://www.fortinet.com/resources/cyberglossary/internet-fraud>[The types of scam]</a><br><a href="https://www.usa.gov/where-report-scams/what-type-scam-do-you-need-report#block-usagov-content">[What type of scam do you need to report? | USAGov]</a></td>
 	</tr>
 	<tr>
 		<td>7</td>
@@ -462,7 +462,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Eric、Xavier、Twilight</td>
 		<td>Lerera is responsible for summarizing the client's core needs at this stage,Twilight was responsible for reviewing the core needs of the client at this point, and based on their review Twilight reworked the web direction and product core. Xavier and Eric worked together properly to create the web and product.</td>
 		<td>Close</td>
-		<td>[Continuous Change in Consumer Demands Creates Risk for Today’s Retailers](https://retailminded.com/continuous-change-in-consumer-demands-creates-risk-for-todays-retailers/#.ZHXvIiLI_cE)<br>[What is demand management, and do you need it?](https://asana.com/resources/demand-management)</td>
+		<td><a href="https://retailminded.com/continuous-change-in-consumer-demands-creates-risk-for-todays-retailers/#.ZHXvIiLI_cE">[Continuous Change in Consumer Demands Creates Risk for Today’s Retailers]</a><br><a href="https://asana.com/resources/demand-management">[What is demand management, and do you need it?]</a></td>
 	</tr>
 		<tr>
 		<td>8</td>
@@ -474,7 +474,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Twilight</td>
 		<td>Due to a variety of reasons, such as increasing project scale or delayed schedule, the required resources (capital, manpower, materials, etc.) of the project may be insufficient, and it is necessary to seek new sources of funds or resource allocation. At this point, Twilight is negotiating financing, while Lareina is following up on material resources.</td>
 		<td>Close</td>
-		<td>[The Problems with Insufficient Resources](https://www.maverickmentoringforbusiness.com.au/the-problems-with-insufficient-resources/#:~:text=The%20Problems%20with%20Insufficient%20Resources%201%20Poor%20Quality,Be%20Favoured%20...%205%20Team%20Morale%20Deteriorates%20)</td>
+		<td><a href="https://www.maverickmentoringforbusiness.com.au/the-problems-with-insufficient-resources/#:~:text=The%20Problems%20with%20Insufficient%20Resources%201%20Poor%20Quality,Be%20Favoured%20...%205%20Team%20Morale%20Deteriorates%20">[The Problems with Insufficient Resources]</a></td>
 	</tr>
 		<tr>
 		<td>9</td>
