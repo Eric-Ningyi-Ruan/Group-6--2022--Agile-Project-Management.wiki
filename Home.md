@@ -365,7 +365,6 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 ·Each member should share a common understanding of the knowledge before getting into the discussion to prevent the topic going too far.<br>
 ·Develop actionable plans to improve the visibility of our teamwork using visual tools or collaboration platforms.
 </h4>
-##  Iteration 3 Risk Register Template
 <h1>Risk Register Template</h1>
 <table>
 	<tr>
@@ -450,7 +449,7 @@ online)</td><td>Laptop<br>Purchase imagines<br><br>UX/UI developer<br>Web develo
 		<td>Lareina、Eric、Xavier、Twilight</td>
 		<td>Review the code and debug, gather evidence and post them to the police</td>
 		<td>Open</td>
-		<td><a href="https://www.fortinet.com/resources/cyberglossary/internet-fraud>[The types of scam]</a><br><a href="https://www.usa.gov/where-report-scams/what-type-scam-do-you-need-report#block-usagov-content">[What type of scam do you need to report? | USAGov]</a></td>
+		<td><a href="https://www.fortinet.com/resources/cyberglossary/internet-fraud">[The types of scam]</a><br><a href="https://www.usa.gov/where-report-scams/what-type-scam-do-you-need-report#block-usagov-content">[What type of scam do you need to report? | USAGov]</a></td>
 	</tr>
 	<tr>
 		<td>7</td>
